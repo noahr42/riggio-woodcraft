@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- The site is a single scrolling page in `src/routes/index.tsx` (mission, gallery, ways to get one); site name, contact address and section content are constants/arrays at the top of that file. Why: one place to swap in the owner's real details.
+- Dark sections use the `ink`, `ink-foreground`, `ink-muted` and `ember` tokens from `src/styles.css`, headings use `font-display`. Why: keeps colour and type out of components.
