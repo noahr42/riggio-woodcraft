@@ -175,7 +175,7 @@ function Index() {
                 A sword can tell a story made from our hands.
               </h2>
               <div className="mt-10 flex items-center gap-6">
-                <div className="aspect-4/5 w-1/2 shrink-0 overflow-hidden rounded-lg bg-muted">
+                <div className="aspect-4/5 w-1/3 shrink-0 overflow-hidden rounded-lg bg-muted">
                   {MAKER_PHOTO ? (
                     <img
                       src={MAKER_PHOTO}
