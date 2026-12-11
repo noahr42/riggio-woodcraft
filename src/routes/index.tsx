@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowDown, Hammer, MapPin, Package } from "lucide-react";
+import { ArrowDown, Hammer, MapPin, Package, User } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 import heroImage from "@/assets/workshop-hero.jpg";
@@ -12,6 +12,8 @@ import longswordImage from "@/assets/sword-longsword.jpg";
 
 const SITE_NAME = "Riggio Woodcraft";
 const CONTACT_EMAIL = "your-email@example.com";
+// Import the maker's portrait from src/assets and set it here; null shows an empty frame.
+const MAKER_PHOTO: string | null = null;
 
 const TITLE = `${SITE_NAME} — Hand-carved wooden swords`;
 const DESCRIPTION =
@@ -172,15 +174,35 @@ function Index() {
 
         <section id="why" className="scroll-mt-8 border-b border-border">
           <div className="mx-auto grid max-w-6xl gap-12 px-6 py-24 lg:grid-cols-[1fr_1.4fr] lg:gap-20">
-            <h2 className="font-display text-3xl font-medium leading-tight tracking-tight text-balance sm:text-4xl">
-              A sword is the oldest story we tell with our hands.
-            </h2>
+            <div>
+              <h2 className="font-display text-3xl font-medium leading-tight tracking-tight text-balance sm:text-4xl">
+                A sword can tell a story made from our hands.
+              </h2>
+              <div className="mt-10 aspect-4/5 w-full max-w-xs overflow-hidden rounded-lg bg-muted">
+                {MAKER_PHOTO ? (
+                  <img
+                    src={MAKER_PHOTO}
+                    alt={`The maker behind ${SITE_NAME}`}
+                    loading="lazy"
+                    width={640}
+                    height={800}
+                    className="size-full object-cover"
+                  />
+                ) : (
+                  <div className="flex size-full flex-col items-center justify-center gap-3 rounded-lg border-2 border-dashed border-border text-muted-foreground">
+                    <User className="size-10" aria-hidden="true" />
+                    <span className="text-sm">Your photo goes here</span>
+                  </div>
+                )}
+              </div>
+            </div>
             <div>
               <p className="text-lg leading-relaxed text-muted-foreground">
                 Most of what we own now is made fast and thrown away faster. I make wooden swords
-                because they're the opposite: slow to make, hard to break, and impossible to hold
-                without standing a little straighter. Whether it's for training, for play or for
-                the wall, I want each one to feel like it was made for the person holding it.
+                because they're the opposite: slow to make, great quality, and impossible to hold
+                without feeling a sense of adventure. Whether it's for hanging on the wall or
+                completing a costume, I want each one to feel like it was made for the person
+                holding it.
               </p>
               <dl className="mt-12 grid gap-8 sm:grid-cols-3">
                 {beliefs.map((belief) => (
