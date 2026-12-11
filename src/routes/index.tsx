@@ -33,16 +33,16 @@ export const Route = createFileRoute("/")({
 
 const beliefs = [
   {
-    title: "Made to be swung",
-    text: "A sword that only hangs on a wall is half a sword. Every one is balanced in the hand before it leaves the bench.",
+    title: "Made to be admired",
+    text: "I carefully shape every curve, edge and line so each sword is beautiful from any angle, whether it's in the hand or on the wall.",
   },
   {
     title: "One at a time",
     text: "No moulds, no batches. Each blade is drawn, cut, shaped and finished by hand from a single board.",
   },
   {
-    title: "Wood that lasts",
-    text: "Ash, oak, maple and walnut, chosen for straight grain and oiled so it ages well through years of use.",
+    title: "Perfect for gifts",
+    text: "A hand-carved sword is a gift nobody expects and nobody forgets — made for the sword enthusiast in your life, or for anyone who loves a striking piece of decor.",
   },
 ];
 
@@ -155,11 +155,11 @@ function Index() {
               Why I make wooden swords
             </p>
             <h1 className="mt-6 max-w-4xl font-display text-4xl font-medium leading-[1.08] tracking-tight text-balance sm:text-6xl lg:text-7xl">
-              Because every kid who ever picked up a stick was right about what it could be.
+              Because I turn my passion into something beautiful; a great gift for a sword enthusiast or simply for decor.
             </h1>
             <p className="mt-8 max-w-2xl text-lg leading-relaxed text-ink-muted">
-              I carve wooden swords by hand so that feeling has something real to hold on to —
-              honest wood, proper balance, and a shape worth keeping for a lifetime.
+              I carve each wooden sword by hand — honest wood, careful shaping, and a piece
+              worth keeping for a lifetime.
             </p>
             <a
               href="#why"
