@@ -87,30 +87,29 @@ const swords = [
   },
 ];
 
-const ways: { icon: LucideIcon; title: string; text: string; action: string; subject: string }[] =
-  [
-    {
-      icon: Hammer,
-      title: "Request a custom sword",
-      text: "Tell me the style, size and wood you have in mind, and who it's for. I'll reply with what's possible and how long it will take.",
-      action: "Describe your sword",
-      subject: "Custom sword request",
-    },
-    {
-      icon: Package,
-      title: "Buy a ready-made one",
-      text: "I usually have a few finished swords waiting for a home. Ask what's on the rack right now and I'll send you photos.",
-      action: "Ask what's available",
-      subject: "Which swords are available?",
-    },
-    {
-      icon: MapPin,
-      title: "Meet me in person",
-      text: "Pick one up and feel the balance for yourself. Write to find out where I'll be showing my work next.",
-      action: "Ask where I'll be",
-      subject: "Where can I see your swords?",
-    },
-  ];
+const ways: { icon: LucideIcon; title: string; text: string; action: string; subject: string }[] = [
+  {
+    icon: Hammer,
+    title: "Request a custom sword",
+    text: "Tell me the style, size and wood you have in mind, and who it's for. I'll reply with what's possible and how long it will take.",
+    action: "Describe your sword",
+    subject: "Custom sword request",
+  },
+  {
+    icon: Package,
+    title: "Buy a ready-made one",
+    text: "I usually have a few finished swords waiting for a home. Ask what's on the rack right now and I'll send you photos.",
+    action: "Ask what's available",
+    subject: "Which swords are available?",
+  },
+  {
+    icon: MapPin,
+    title: "Meet me in person",
+    text: "Pick one up and feel the balance for yourself. Write to find out where I'll be showing my work next.",
+    action: "Ask where I'll be",
+    subject: "Where can I see your swords?",
+  },
+];
 
 const navLinks = [
   { href: "#why", label: "Why" },
@@ -157,12 +156,9 @@ function Index() {
               Why I make wooden swords
             </p>
             <h1 className="mt-6 max-w-4xl font-display text-4xl font-medium leading-[1.08] tracking-tight text-balance sm:text-6xl lg:text-7xl">
-              Because I turn my passion into something beautiful; a great gift for a sword enthusiast or simply for decor.
+              Because I turn my passion into something beautiful; a great gift for a sword
+              enthusiast or simply for decor.
             </h1>
-            <p className="mt-8 max-w-2xl text-lg leading-relaxed text-ink-muted">
-              I carve each wooden sword by hand — honest wood, careful shaping, and a piece
-              worth keeping for a lifetime.
-            </p>
             <a
               href="#why"
               className="mt-12 inline-flex items-center gap-2 text-sm font-medium text-ink-foreground transition-colors hover:text-ember"
@@ -178,22 +174,28 @@ function Index() {
               <h2 className="font-display text-3xl font-medium leading-tight tracking-tight text-balance sm:text-4xl">
                 A sword can tell a story made from our hands.
               </h2>
-              <div className="mt-10 aspect-4/5 w-full max-w-xs overflow-hidden rounded-lg bg-muted">
-                {MAKER_PHOTO ? (
-                  <img
-                    src={MAKER_PHOTO}
-                    alt={`The maker behind ${SITE_NAME}`}
-                    loading="lazy"
-                    width={640}
-                    height={800}
-                    className="size-full object-cover"
-                  />
-                ) : (
-                  <div className="flex size-full flex-col items-center justify-center gap-3 rounded-lg border-2 border-dashed border-border text-muted-foreground">
-                    <User className="size-10" aria-hidden="true" />
-                    <span className="text-sm">Your photo goes here</span>
-                  </div>
-                )}
+              <div className="mt-10 flex items-center gap-6">
+                <div className="aspect-4/5 w-1/2 shrink-0 overflow-hidden rounded-lg bg-muted">
+                  {MAKER_PHOTO ? (
+                    <img
+                      src={MAKER_PHOTO}
+                      alt={`The maker behind ${SITE_NAME}`}
+                      loading="lazy"
+                      width={640}
+                      height={800}
+                      className="size-full object-cover"
+                    />
+                  ) : (
+                    <div className="flex size-full flex-col items-center justify-center gap-3 rounded-lg border-2 border-dashed border-border text-muted-foreground">
+                      <User className="size-10" aria-hidden="true" />
+                      <span className="px-2 text-center text-sm">Your photo goes here</span>
+                    </div>
+                  )}
+                </div>
+                <p className="min-w-0 font-display text-lg leading-relaxed">
+                  I carve each wooden sword by hand — honest wood, careful shaping, and a piece
+                  worth keeping for a lifetime.
+                </p>
               </div>
             </div>
             <div>
