@@ -51,25 +51,15 @@ const beliefs = [
   },
 ];
 
-const swords = [
-  {
-    name: "The Tapered Longsword",
-    finish: "Natural",
-    text: "A long, slender blade that narrows to a fine point, with a curved guard and a round pommel.",
-    image: taperedLongswordAsset.url,
-  },
-  {
-    name: "The Straight-Guard Longsword",
-    finish: "Natural",
-    text: "A broad, gently swelling blade with a squared guard, left bare to show the grain.",
-    image: straightGuardLongswordAsset.url,
-  },
-  {
-    name: "The Leaf-Blade Sword",
-    finish: "Natural",
-    text: "A blade that widens like a leaf before its point, under a flared, pointed guard.",
-    image: leafBladeSwordAsset.url,
-  },
+// Shown together under one heading, without individual captions.
+const SIMPLE_GROUP_TITLE = "Simple Designs";
+const simpleSwords = [
+  { name: "Tapered longsword", image: taperedLongswordAsset.url },
+  { name: "Straight-guard longsword", image: straightGuardLongswordAsset.url },
+  { name: "Leaf-blade sword", image: leafBladeSwordAsset.url },
+];
+
+const otherSwords = [
   {
     name: "The Silver Arming Sword",
     finish: "Painted",
@@ -253,8 +243,27 @@ function Index() {
             <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
               A selection of what I can make. Any of these can be the starting point for yours.
             </p>
-            <ul className="mt-14 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-              {swords.map((sword) => (
+            <h3 className="mt-14 font-display text-2xl font-medium tracking-tight sm:text-3xl">
+              {SIMPLE_GROUP_TITLE}
+            </h3>
+            <ul className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+              {simpleSwords.map((sword) => (
+                <li key={sword.name}>
+                  <div className="aspect-2/5 overflow-hidden rounded-lg bg-muted">
+                    <img
+                      src={sword.image}
+                      alt={`${sword.name}, a hand-carved wooden sword`}
+                      loading="lazy"
+                      width={960}
+                      height={1920}
+                      className="size-full object-cover transition-transform duration-700 hover:scale-105"
+                    />
+                  </div>
+                </li>
+              ))}
+            </ul>
+            <ul className="mt-20 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+              {otherSwords.map((sword) => (
                 <li key={sword.name}>
                   <div className="aspect-2/5 overflow-hidden rounded-lg bg-muted">
                     <img
