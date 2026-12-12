@@ -51,50 +51,26 @@ const beliefs = [
   },
 ];
 
-// Shown together under one heading, without individual captions.
-const SIMPLE_GROUP_TITLE = "Simple Designs";
-const simpleSwords = [
-  { name: "Tapered longsword", image: taperedLongswordAsset.url },
-  { name: "Straight-guard longsword", image: straightGuardLongswordAsset.url },
-  { name: "Leaf-blade sword", image: leafBladeSwordAsset.url },
-];
-
-const otherSwords = [
+// Each group shows its photos together under one heading, without individual captions.
+const swordGroups = [
   {
-    name: "The Silver Arming Sword",
-    finish: "Painted",
-    text: "A one-handed sword painted to look like steel, with a wrapped brown grip.",
-    image: silverArmingSwordAsset.url,
+    title: "Simple Designs",
+    swords: [
+      { name: "Tapered longsword", image: taperedLongswordAsset.url },
+      { name: "Straight-guard longsword", image: straightGuardLongswordAsset.url },
+      { name: "Leaf-blade sword", image: leafBladeSwordAsset.url },
+      { name: "Silver arming sword", image: silverArmingSwordAsset.url },
+      { name: "Carved dagger", image: carvedDaggerAsset.url },
+    ],
   },
   {
-    name: "The Runed Longsword",
-    finish: "Painted",
-    text: "A silvered longsword with lettering running down the blade and a detailed guard and pommel.",
-    image: runedLongswordAsset.url,
-  },
-  {
-    name: "The Short Sword",
-    finish: "Painted",
-    text: "A curving, leaf-shaped blade with flowing script and a wrapped red-brown grip.",
-    image: shortSwordScriptAsset.url,
-  },
-  {
-    name: "The Curved Knife",
-    finish: "Painted",
-    text: "A sweeping single-edged blade with hand-drawn vines and script, and a dark grip.",
-    image: curvedKnifeAsset.url,
-  },
-  {
-    name: "The Decorated Long Knife",
-    finish: "Painted",
-    text: "A slender, wavy blade with a hand-drawn design and a copper-coloured handle inlay.",
-    image: decoratedLongKnifeAsset.url,
-  },
-  {
-    name: "The Carved Dagger",
-    finish: "Natural",
-    text: "A small dagger cut from a single piece, with a faceted blade and shaped grip.",
-    image: carvedDaggerAsset.url,
+    title: "Movie Replicas",
+    swords: [
+      { name: "Runed longsword", image: runedLongswordAsset.url },
+      { name: "Short sword with script", image: shortSwordScriptAsset.url },
+      { name: "Curved knife", image: curvedKnifeAsset.url },
+      { name: "Decorated long knife", image: decoratedLongKnifeAsset.url },
+    ],
   },
 ];
 
@@ -243,48 +219,29 @@ function Index() {
             <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
               A selection of what I can make. Any of these can be the starting point for yours.
             </p>
-            <h3 className="mt-14 font-display text-2xl font-medium tracking-tight sm:text-3xl">
-              {SIMPLE_GROUP_TITLE}
-            </h3>
-            <ul className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-              {simpleSwords.map((sword) => (
-                <li key={sword.name}>
-                  <div className="aspect-2/5 overflow-hidden rounded-lg bg-muted">
-                    <img
-                      src={sword.image}
-                      alt={`${sword.name}, a hand-carved wooden sword`}
-                      loading="lazy"
-                      width={960}
-                      height={1920}
-                      className="size-full object-cover transition-transform duration-700 hover:scale-105"
-                    />
-                  </div>
-                </li>
-              ))}
-            </ul>
-            <ul className="mt-20 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-              {otherSwords.map((sword) => (
-                <li key={sword.name}>
-                  <div className="aspect-2/5 overflow-hidden rounded-lg bg-muted">
-                    <img
-                      src={sword.image}
-                      alt={`${sword.name}, a hand-carved wooden sword`}
-                      loading="lazy"
-                      width={960}
-                      height={1920}
-                      className="size-full object-cover transition-transform duration-700 hover:scale-105"
-                    />
-                  </div>
-                  <div className="mt-5 flex items-baseline justify-between gap-4">
-                    <h3 className="font-display text-xl font-semibold">{sword.name}</h3>
-                    <span className="shrink-0 text-xs font-medium uppercase tracking-widest text-primary">
-                      {sword.finish}
-                    </span>
-                  </div>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{sword.text}</p>
-                </li>
-              ))}
-            </ul>
+            {swordGroups.map((group) => (
+              <div key={group.title} className="mt-16">
+                <h3 className="font-display text-2xl font-medium tracking-tight sm:text-3xl">
+                  {group.title}
+                </h3>
+                <ul className="mt-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                  {group.swords.map((sword) => (
+                    <li key={sword.name}>
+                      <div className="aspect-2/5 overflow-hidden rounded-lg bg-muted">
+                        <img
+                          src={sword.image}
+                          alt={`${sword.name}, a hand-carved wooden sword`}
+                          loading="lazy"
+                          width={960}
+                          height={1920}
+                          className="size-full object-cover transition-transform duration-700 hover:scale-105"
+                        />
+                      </div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         </section>
 
