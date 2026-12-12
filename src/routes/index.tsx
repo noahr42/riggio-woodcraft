@@ -3,12 +3,15 @@ import { ArrowDown, Hammer, MapPin, Package, User } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 import heroImage from "@/assets/workshop-hero.jpg";
-import armingImage from "@/assets/sword-arming.jpg";
-import bokkenImage from "@/assets/sword-bokken.jpg";
-import childImage from "@/assets/sword-child.jpg";
-import displayImage from "@/assets/sword-display.jpg";
-import gladiusImage from "@/assets/sword-gladius.jpg";
-import longswordImage from "@/assets/sword-longsword.jpg";
+import taperedLongswordAsset from "@/assets/tapered-longsword.jpg.asset.json";
+import straightGuardLongswordAsset from "@/assets/straight-guard-longsword.jpg.asset.json";
+import leafBladeSwordAsset from "@/assets/leaf-blade-sword.jpg.asset.json";
+import silverArmingSwordAsset from "@/assets/silver-arming-sword.jpg.asset.json";
+import runedLongswordAsset from "@/assets/runed-longsword.jpg.asset.json";
+import shortSwordScriptAsset from "@/assets/short-sword-script.jpg.asset.json";
+import curvedKnifeAsset from "@/assets/curved-knife.jpg.asset.json";
+import decoratedLongKnifeAsset from "@/assets/decorated-long-knife.jpg.asset.json";
+import carvedDaggerAsset from "@/assets/carved-dagger.jpg.asset.json";
 
 const SITE_NAME = "Riggio Woodcraft";
 const CONTACT_EMAIL = "your-email@example.com";
@@ -50,40 +53,58 @@ const beliefs = [
 
 const swords = [
   {
-    name: "The Longsword",
-    wood: "Ash",
-    text: "A two-handed training sword with the weight and reach of the real thing.",
-    image: longswordImage,
+    name: "The Tapered Longsword",
+    finish: "Natural",
+    text: "A long, slender blade that narrows to a fine point, with a curved guard and a round pommel.",
+    image: taperedLongswordAsset.url,
   },
   {
-    name: "The Arming Sword",
-    wood: "Oak",
-    text: "One-handed and quick, with a cord-wrapped grip and wheel pommel.",
-    image: armingImage,
+    name: "The Straight-Guard Longsword",
+    finish: "Natural",
+    text: "A broad, gently swelling blade with a squared guard, left bare to show the grain.",
+    image: straightGuardLongswordAsset.url,
   },
   {
-    name: "The Bokken",
-    wood: "Red oak",
-    text: "A single curved piece, shaped and oiled for daily practice.",
-    image: bokkenImage,
+    name: "The Leaf-Blade Sword",
+    finish: "Natural",
+    text: "A blade that widens like a leaf before its point, under a flared, pointed guard.",
+    image: leafBladeSwordAsset.url,
   },
   {
-    name: "The Gladius",
-    wood: "Walnut & maple",
-    text: "A short, broad blade with a turned grip in two contrasting woods.",
-    image: gladiusImage,
+    name: "The Silver Arming Sword",
+    finish: "Painted",
+    text: "A one-handed sword painted to look like steel, with a wrapped brown grip.",
+    image: silverArmingSwordAsset.url,
   },
   {
-    name: "The Squire",
-    wood: "Maple",
-    text: "Sized for small hands, with a rounded tip and softened edges.",
-    image: childImage,
+    name: "The Runed Longsword",
+    finish: "Painted",
+    text: "A silvered longsword with lettering running down the blade and a detailed guard and pommel.",
+    image: runedLongswordAsset.url,
   },
   {
-    name: "The Heirloom",
-    wood: "Walnut",
-    text: "A display piece with knotwork carved into the guard and pommel.",
-    image: displayImage,
+    name: "The Short Sword",
+    finish: "Painted",
+    text: "A curving, leaf-shaped blade with flowing script and a wrapped red-brown grip.",
+    image: shortSwordScriptAsset.url,
+  },
+  {
+    name: "The Curved Knife",
+    finish: "Painted",
+    text: "A sweeping single-edged blade with hand-drawn vines and script, and a dark grip.",
+    image: curvedKnifeAsset.url,
+  },
+  {
+    name: "The Decorated Long Knife",
+    finish: "Painted",
+    text: "A slender, wavy blade with a hand-drawn design and a copper-coloured handle inlay.",
+    image: decoratedLongKnifeAsset.url,
+  },
+  {
+    name: "The Carved Dagger",
+    finish: "Natural",
+    text: "A small dagger cut from a single piece, with a faceted blade and shaped grip.",
+    image: carvedDaggerAsset.url,
   },
 ];
 
@@ -235,20 +256,20 @@ function Index() {
             <ul className="mt-14 grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
               {swords.map((sword) => (
                 <li key={sword.name}>
-                  <div className="aspect-4/5 overflow-hidden rounded-lg bg-muted">
+                  <div className="aspect-2/5 overflow-hidden rounded-lg bg-muted">
                     <img
                       src={sword.image}
-                      alt={`${sword.name}, a hand-carved wooden sword in ${sword.wood.toLowerCase()}`}
+                      alt={`${sword.name}, a hand-carved wooden sword`}
                       loading="lazy"
-                      width={900}
-                      height={1125}
+                      width={960}
+                      height={1920}
                       className="size-full object-cover transition-transform duration-700 hover:scale-105"
                     />
                   </div>
                   <div className="mt-5 flex items-baseline justify-between gap-4">
                     <h3 className="font-display text-xl font-semibold">{sword.name}</h3>
                     <span className="shrink-0 text-xs font-medium uppercase tracking-widest text-primary">
-                      {sword.wood}
+                      {sword.finish}
                     </span>
                   </div>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{sword.text}</p>
