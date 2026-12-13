@@ -16,6 +16,7 @@ import makerPortraitAsset from "@/assets/maker-portrait.jpg.asset.json";
 
 const SITE_NAME = "Riggio Woodcraft";
 const CONTACT_EMAIL = "noah@rigg.io";
+const MAKER_NAME = "Noah Riggio";
 // The maker's portrait; null shows an empty frame.
 const MAKER_PHOTO: string | null = makerPortraitAsset.url;
 
@@ -180,10 +181,13 @@ function Index() {
                     </div>
                   )}
                 </div>
-                <p className="min-w-0 font-display text-lg leading-relaxed">
-                  I carve each wooden sword by hand — honest wood, careful shaping, and a piece
-                  worth keeping for a lifetime.
-                </p>
+                <div className="min-w-0 font-display text-lg leading-relaxed">
+                  <p className="font-bold">{MAKER_NAME}</p>
+                  <p className="mt-2">
+                    I carve each wooden sword by hand — sturdy wood, careful shaping, and a piece
+                    worth keeping for a lifetime.
+                  </p>
+                </div>
               </div>
             </div>
             <div>
