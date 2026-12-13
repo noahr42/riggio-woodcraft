@@ -14,7 +14,7 @@ import decoratedLongKnifeAsset from "@/assets/decorated-long-knife.jpg.asset.jso
 import carvedDaggerAsset from "@/assets/carved-dagger.jpg.asset.json";
 
 const SITE_NAME = "Riggio Woodcraft";
-const CONTACT_EMAIL = "your-email@example.com";
+const CONTACT_EMAIL = "noah@rigg.io";
 // Import the maker's portrait from src/assets and set it here; null shows an empty frame.
 const MAKER_PHOTO: string | null = null;
 
