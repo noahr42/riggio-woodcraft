@@ -12,11 +12,12 @@ import shortSwordScriptAsset from "@/assets/short-sword-script.jpg.asset.json";
 import curvedKnifeAsset from "@/assets/curved-knife.jpg.asset.json";
 import decoratedLongKnifeAsset from "@/assets/decorated-long-knife.jpg.asset.json";
 import carvedDaggerAsset from "@/assets/carved-dagger.jpg.asset.json";
+import makerPortraitAsset from "@/assets/maker-portrait.jpg.asset.json";
 
 const SITE_NAME = "Riggio Woodcraft";
 const CONTACT_EMAIL = "noah@rigg.io";
-// Import the maker's portrait from src/assets and set it here; null shows an empty frame.
-const MAKER_PHOTO: string | null = null;
+// The maker's portrait; null shows an empty frame.
+const MAKER_PHOTO: string | null = makerPortraitAsset.url;
 
 const TITLE = `${SITE_NAME} — Hand-carved wooden swords`;
 const DESCRIPTION =
@@ -168,8 +169,8 @@ function Index() {
                       src={MAKER_PHOTO}
                       alt={`The maker behind ${SITE_NAME}`}
                       loading="lazy"
-                      width={640}
-                      height={800}
+                      width={960}
+                      height={1200}
                       className="size-full object-cover"
                     />
                   ) : (
