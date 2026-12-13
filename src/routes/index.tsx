@@ -3,22 +3,22 @@ import { ArrowDown, Hammer, MapPin, Package, User } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 import heroImage from "@/assets/workshop-hero.jpg";
-import taperedLongswordAsset from "@/assets/tapered-longsword.jpg.asset.json";
-import straightGuardLongswordAsset from "@/assets/straight-guard-longsword.jpg.asset.json";
-import leafBladeSwordAsset from "@/assets/leaf-blade-sword.jpg.asset.json";
-import silverArmingSwordAsset from "@/assets/silver-arming-sword.jpg.asset.json";
-import runedLongswordAsset from "@/assets/runed-longsword.jpg.asset.json";
-import shortSwordScriptAsset from "@/assets/short-sword-script.jpg.asset.json";
-import curvedKnifeAsset from "@/assets/curved-knife.jpg.asset.json";
-import decoratedLongKnifeAsset from "@/assets/decorated-long-knife.jpg.asset.json";
-import carvedDaggerAsset from "@/assets/carved-dagger.jpg.asset.json";
-import makerPortraitAsset from "@/assets/maker-portrait.jpg.asset.json";
+import taperedLongswordAsset from "@/assets/tapered-longsword.jpg";
+import straightGuardLongswordAsset from "@/assets/straight-guard-longsword.jpg";
+import leafBladeSwordAsset from "@/assets/leaf-blade-sword.jpg";
+import silverArmingSwordAsset from "@/assets/silver-arming-sword.jpg";
+import runedLongswordAsset from "@/assets/runed-longsword.jpg";
+import shortSwordScriptAsset from "@/assets/short-sword-script.jpg";
+import curvedKnifeAsset from "@/assets/curved-knife.jpg";
+import decoratedLongKnifeAsset from "@/assets/decorated-long-knife.jpg";
+import carvedDaggerAsset from "@/assets/carved-dagger.jpg";
+import makerPortraitAsset from "@/assets/maker-portrait.jpg";
 
 const SITE_NAME = "Riggio Woodcraft";
 const CONTACT_EMAIL = "noah@rigg.io";
 const MAKER_NAME = "Noah Riggio";
 // The maker's portrait; null shows an empty frame.
-const MAKER_PHOTO: string | null = makerPortraitAsset.url;
+const MAKER_PHOTO: string | null = makerPortraitAsset;
 
 const TITLE = `${SITE_NAME} — Hand-carved wooden swords`;
 const DESCRIPTION =
@@ -58,20 +58,20 @@ const swordGroups = [
   {
     title: "Simple Designs",
     swords: [
-      { name: "Tapered longsword", image: taperedLongswordAsset.url },
-      { name: "Straight-guard longsword", image: straightGuardLongswordAsset.url },
-      { name: "Leaf-blade sword", image: leafBladeSwordAsset.url },
-      { name: "Silver arming sword", image: silverArmingSwordAsset.url },
-      { name: "Carved dagger", image: carvedDaggerAsset.url },
+      { name: "Tapered longsword", image: taperedLongswordAsset },
+      { name: "Straight-guard longsword", image: straightGuardLongswordAsset },
+      { name: "Leaf-blade sword", image: leafBladeSwordAsset },
+      { name: "Silver arming sword", image: silverArmingSwordAsset },
+      { name: "Carved dagger", image: carvedDaggerAsset },
     ],
   },
   {
     title: "Movie Replicas",
     swords: [
-      { name: "Runed longsword", image: runedLongswordAsset.url },
-      { name: "Short sword with script", image: shortSwordScriptAsset.url },
-      { name: "Curved knife", image: curvedKnifeAsset.url },
-      { name: "Decorated long knife", image: decoratedLongKnifeAsset.url },
+      { name: "Runed longsword", image: runedLongswordAsset },
+      { name: "Short sword with script", image: shortSwordScriptAsset },
+      { name: "Curved knife", image: curvedKnifeAsset },
+      { name: "Decorated long knife", image: decoratedLongKnifeAsset },
     ],
   },
 ];
